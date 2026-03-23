@@ -1,0 +1,1 @@
+# T-biyiy-tildi-qayta-islew-h-m-Mashinal-q-yreniw-NLP-Machine-Learning-
